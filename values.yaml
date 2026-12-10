@@ -38,3 +38,5 @@ keyVault:
   name: kv-fitnest-dev
   tenantId: 47e0c278-4435-4f2d-b6af-a07e7170c640
   identityClientId: 996b1825-8209-4d9c-8d98-571436fb8064
+# Spec v4: home-gym visits use the 12-visit general limit first (dev only until the apps ship).
+homeGymGeneralLimitFirst: "true"

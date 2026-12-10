@@ -72,6 +72,10 @@ spec:
               value: {{ .Values.database.hikariMaxPool | quote }}
             - name: HIKARI_MIN_IDLE
               value: {{ .Values.database.hikariMinIdle | quote }}
+            {{- with .Values.homeGymGeneralLimitFirst }}
+            - name: HOME_GYM_GENERAL_LIMIT_FIRST
+              value: {{ . | quote }}
+            {{- end }}
           {{- if .Values.keyVault.enabled }}
           volumeMounts:
             - name: secrets
